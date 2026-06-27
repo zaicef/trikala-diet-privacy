@@ -94,6 +94,10 @@
       color: #3a5244;
     }
 
+    .section p + p {
+      margin-top: 10px;
+    }
+
     .highlight {
       background: #eaf4ee;
       border-left: 3px solid var(--green-light);
@@ -103,6 +107,34 @@
       font-size: 0.9rem;
       color: var(--green);
       font-weight: 500;
+    }
+
+    .highlight a {
+      color: var(--green);
+    }
+
+    .tag {
+      display: inline-block;
+      background: #eaf4ee;
+      color: var(--green);
+      font-size: 0.75rem;
+      font-weight: 500;
+      border-radius: 20px;
+      padding: 2px 10px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    ul li {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: #3a5244;
+      margin-bottom: 4px;
     }
 
     footer {
@@ -128,7 +160,7 @@
 <header>
   <span class="icon">🥦</span>
   <h1>Trikala Diet</h1>
-  <p>Privacy Policy &nbsp;·&nbsp; Last updated: June 3, 2026</p>
+  <p>Privacy Policy &nbsp;·&nbsp; Last updated: June 28, 2026</p>
 </header>
 
 <main>
@@ -136,36 +168,51 @@
   <div class="section">
     <h2><span class="num">1</span> Data Collection</h2>
     <p>Trikala Diet does not collect, transmit, or share any personal data. All information you enter in the app — meals, exercise sessions, and weight — is stored exclusively on your device.</p>
-    <div class="highlight">🔒 Your data never leaves your phone.</div>
+    <p>The only exception is the optional AI Calorie Estimation feature (see Section 3), which sends limited text you type to a third-party AI service solely to generate a calorie estimate.</p>
+    <div class="highlight">🔒 Your data never leaves your phone, except when you explicitly use the optional AI estimation feature.</div>
   </div>
 
   <div class="section">
     <h2><span class="num">2</span> Internet Access</h2>
-    <p>The app does not connect to the internet and does not communicate with any external servers. No accounts, no cloud sync, no remote storage.</p>
+    <p>The app does not connect to the internet during normal use. No accounts, no cloud sync, no remote storage.</p>
+    <p>The only exception is the optional AI Calorie Estimation feature: when you tap the ⚡ button, the app makes a single HTTPS request to Anthropic's API to generate an estimate. This request is made only on your explicit action and is not used for any other purpose.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">3</span> Data Storage</h2>
+    <h2><span class="num">3</span> AI Calorie Estimation <span class="tag">Optional Feature</span></h2>
+    <p>When you tap the AI estimate button (⚡) next to the calorie field, the following information is sent to Anthropic, PBC (<a href="https://anthropic.com" target="_blank">anthropic.com</a>):</p>
+    <ul>
+      <li>The food or exercise description you typed</li>
+      <li>Any optional notes you added</li>
+      <li>Your most recently recorded body weight (for exercise calorie estimation only)</li>
+    </ul>
+    <p style="margin-top:12px;">This data is used exclusively to generate a calorie estimate and is not stored by us on any server. Anthropic may process this data in accordance with their own privacy policy.</p>
+    <div class="highlight">ℹ️ This feature is entirely optional. You can always enter calories manually without sending any data externally. Anthropic's privacy policy: <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></div>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">4</span> Data Storage</h2>
     <p>All data is stored locally on your device using SQLite, a standard on-device database. Uninstalling the app permanently and irreversibly deletes all stored data.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">4</span> PDF Export</h2>
+    <h2><span class="num">5</span> PDF Export</h2>
     <p>When you export a PDF report, the file is saved on your device. Any decision to share it with your nutritionist or anyone else is entirely your choice and responsibility.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">5</span> Third-Party Services</h2>
+    <h2><span class="num">6</span> Third-Party Services</h2>
     <p>The app does not use any analytics platforms, advertising networks, or tracking services of any kind.</p>
+    <p>The only third-party service used is <strong>Anthropic</strong> (<a href="https://anthropic.com" target="_blank">anthropic.com</a>), and only when you explicitly use the optional AI Calorie Estimation feature described in Section 3.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">6</span> Children's Privacy</h2>
+    <h2><span class="num">7</span> Children's Privacy</h2>
     <p>Trikala Diet does not knowingly collect any data from anyone, including children under the age of 13.</p>
   </div>
 
   <div class="section">
-    <h2><span class="num">7</span> Contact</h2>
+    <h2><span class="num">8</span> Contact</h2>
     <p>If you have any questions about this Privacy Policy, please contact us at:</p>
     <div class="highlight">✉️ <a href="mailto:maniateas@gmail.com">maniateas@gmail.com</a></div>
   </div>
